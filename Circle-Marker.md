@@ -9,6 +9,10 @@ The circle marker is used to draw circles on the map.
 
 \* is an optional component
 
+### What it looks like
+
+*insert screenshot of this marker here*
+
 ### API Examples
 
 ```java
