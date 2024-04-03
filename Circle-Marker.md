@@ -22,20 +22,19 @@ Circle circle = new Circle(new Point(0, 0), 10.0D)
 
 Extended JSON:
 ```jsonc
-[
-  "circ",
-  [
-    [
-      0,   /* center X */
-      0    /* center Z */
-    ],
-    10.0   /* radius */
+{
+  "type": "circ",
+  "data": {
+    "key": "my_circle",
+    "center": {
+      "x": 0,
+      "z": 0
+    },
+    "radius": 10.0,
+    "pane": "custom_pane"
   ],
-  [/*options*/]
-]
-```
-
-Condensed JSON:
-```jsonc
-["circ",[[0,0],10],[/*options*/]]
+  "options": {
+    /* See ([[Options|Marker-Options]]) Page */
+  }
+}
 ```
